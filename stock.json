@@ -1042,6 +1042,22 @@
   ],
   "alerts": [
     {
+      "pid": "p5",
+      "store": "bb_on935",
+      "time": "23:21",
+      "tag": "GONE",
+      "status": "out",
+      "extra": "sold out"
+    },
+    {
+      "pid": "p5",
+      "store": "bb_on935",
+      "time": "23:20",
+      "tag": "LOW",
+      "status": "low",
+      "extra": "1 unit(s) \u00b7 $1099.99"
+    },
+    {
       "pid": "p5alt",
       "store": "bb_online",
       "time": "00:01",
@@ -1504,23 +1520,7 @@
       "tag": "GONE",
       "status": "out",
       "extra": "sold out"
-    },
-    {
-      "pid": "p5",
-      "store": "bb_on954",
-      "time": "19:08",
-      "tag": "LOW",
-      "status": "low",
-      "extra": "1 unit(s) \u00b7 $1099.99"
-    },
-    {
-      "pid": "p5",
-      "store": "bb_on954",
-      "time": "18:12",
-      "tag": "GONE",
-      "status": "out",
-      "extra": "sold out"
     }
   ],
-  "updated": "2026-12-02T22:58:24.759082"
+  "updated": "2026-12-02T23:28:30.020474"
 }
