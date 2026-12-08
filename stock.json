@@ -865,14 +865,6 @@
     },
     {
       "pid": "p5alt",
-      "store": "bb",
-      "qty": 0,
-      "price": 1099.95,
-      "status": "out",
-      "seenSecs": 0
-    },
-    {
-      "pid": "p5alt",
       "store": "bb_aval",
       "qty": 0,
       "price": 1099.95,
@@ -1522,5 +1514,5 @@
       "extra": "sold out"
     }
   ],
-  "updated": "2026-12-07T23:58:23.328859"
+  "updated": "2026-12-08T00:28:30.189971"
 }
